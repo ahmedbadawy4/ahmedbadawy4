@@ -2,17 +2,6 @@
 
 Experience designing and operating AWS and hybrid infrastructure. I combine architecture ownership and technical leadership with hands-on Kubernetes, Terraform, CI/CD and observability.
 
-#### GitHub Statistics
-
-![](https://github-readme-streak-stats-eight.vercel.app/?user=ahmedbadawy4&theme=dark&hide_border=false&v=2)  
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ahmedbadawy4&theme=dark&hide_border=false&layout=compact&langs_count=12&hide=makefile,mako)
-
-The chart counts only my public repositories. My private repositories add **Rust** and **PowerShell**, and much more Python, TypeScript and Terraform than the public ones show, so those are not in the chart.
-
-#### Trophies
-
-![](https://github-profile-trophies.vercel.app/?username=ahmedbadawy4&theme=dark&column=7&margin-w=15&margin-h=15)
-
 ## What I work with
 
 | Area | Tools and practices |
